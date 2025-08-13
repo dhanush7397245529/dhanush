@@ -1,0 +1,24 @@
+.hlo{
+    color: aquamarine;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 40px;
+    font-weight: 600;
+    margin-left: 500px;
+    margin-top: 100px;
+}
+
+
+.wel{
+    color: blueviolet;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 80px;
+    margin-left: 500px;
+    margin-top: 100px;
+}
+
+.content{
+    width: 125px;
+    margin-left: 650px;
+    border: 3px solid blue;
+    padding: 15px;
+}

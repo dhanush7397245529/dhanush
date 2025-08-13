@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        
+            <h1 id="welcome"></h1> 
+        
+         <input type="text" id="input1">
+        <input type="text" id="input2">
+        <button onclick="add()">add</button>
+        <button onclick="sub()">sub</button>
+        <button onclick="mul()">mul</button>
+        <button onclick="div()">div</button>
+        <button onclick="mod()">mod</button>
+        <button onclick="power()">pow</button>
+        
+    </body>
+
+    <script>
+         function add(){
+            let a = document.getElementById("input1").value
+            let b = document.getElementById("input2").value
+            let c = parseInt(a) + parseInt(b)
+            console.log(c);
+            
+            document.getElementById("welcome").textContent=c
+        }
+            
+
+        function sub(){
+            let a = document.getElementById("input1").value
+            let b = document.getElementById("input2").value
+            let c = parseInt(a) - parseInt(b)
+            console.log(c);
+
+            document.getElementById("welcome").textContent=c
+            
+        }
+
+         function mul(){
+            let a = document.getElementById("input1").value
+            let b = document.getElementById("input2").value
+            let c = parseInt(a) * parseInt(b)
+            console.log(c);
+            
+            document.getElementById("welcome").textContent=c
+        }
+
+         function div(){
+            let a = document.getElementById("input1").value
+            let b = document.getElementById("input2").value
+            let c = parseInt(a) / parseInt(b)
+            console.log(c);
+            
+            document.getElementById("welcome").textContent=c
+        }
+
+         function mod(){
+            let a = document.getElementById("input1").value
+            let b = document.getElementById("input2").value
+            let c = parseInt(a) % parseInt(b)
+            console.log(c);
+            
+            document.getElementById("welcome").textContent=c
+        }
+
+         function power(){
+            let a = document.getElementById("input1").value
+            let b = document.getElementById("input2").value
+            let c = parseInt(a) ** parseInt(b)
+            console.log(c);
+            
+            document.getElementById("welcome").textContent=c
+        }
+
+       
+            
+    </script>
+</html>

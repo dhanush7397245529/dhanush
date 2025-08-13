@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>login page</title>
+    </head>
+    <body>
+        <div>
+            <h2>LOG IN</h2>
+            <input type="text" placeholder="enter your username" id="input1"><br>
+            <input type="text" placeholder="enter your password" id="input2"><br>
+            <button onclick="handlesubmit()">log in</button>
+
+        </div>
+    </body>
+    <script>
+        function handlesubmit() {
+            let loginusername = document.getElementById("input1").value 
+            let loginpassword = document.getElementById("input2").value 
+            let signupusername = localStorage.getItem("usename")
+            let signuppassword = localStorage.getItem("password")
+
+            if(signupusername === '' || loginpassword ===''){
+                alert("pls fill all fields")
+            }else if(signupusername === loginusername && signuppassword === loginpassword){
+                alert("login succesfull")
+            } else{
+                alert("invalid username or password")
+            }
+
+           
+        }
+
+    </script>
+</html>

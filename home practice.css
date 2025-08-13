@@ -1,0 +1,18 @@
+body{
+    background-color: aqua;
+}
+
+.content{
+    margin: 200px;
+    margin-left: 650px;
+    border: 3px solid black;
+    padding: 15px;
+    padding-right: 5px;
+    width: 200px;
+    font-size: larger;
+
+}
+.login{
+    margin-left: 50px;
+}
+

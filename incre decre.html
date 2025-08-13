@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1 id="sample">0</h1>
+        <button onclick="handleincrement()">+</button>
+        <button onclick="handledecrement()">-</button>
+    </body>
+    <script>
+        var count=0;
+        function handleincrement() {
+            count++;
+            document.getElementById("sample").textContent=count;
+        }
+
+          var count=0;
+        function handledecrement() {
+            count--;
+            document.getElementById("sample").textContent=count;
+        }
+
+        
+    </script>
+</html>
